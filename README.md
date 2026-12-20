@@ -1,6 +1,6 @@
 # k-ecosystem-dashboard
 
-K2000 · 生态进度看板 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K2000 · 生态进度看板 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 K 生态 2000 库全景进度看板汇总器，强制 published <= verified <= total 层次守恒不变量并计算万分比完成率。
 
@@ -11,7 +11,7 @@ K 生态 2000 库全景进度看板汇总器，强制 published <= verified <= t
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_dashboard;`：
 
 ```sh
-k add kense-labs/k-ecosystem-dashboard --version "^0.1.0"
+k add kense-labs/k-ecosystem-dashboard --version "^0.1.1"
 k lock
 k audit
 ```
