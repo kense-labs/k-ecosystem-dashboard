@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_dashboard_core;
 
 import std;
 

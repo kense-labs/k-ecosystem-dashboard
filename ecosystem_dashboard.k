@@ -1,7 +1,7 @@
 namespace ecosystem_dashboard;
 
 import std;
-import .internal.core;
+import .internal.ecosystem_dashboard_core;
 
 struct ProgressBoard {
     ok:            bool = false,
@@ -27,8 +27,8 @@ fn render_progress(total: i64, verified: i64, published: i64) -> ProgressBoard {
     return ProgressBoard {
         ok:            true,
         rc:            0,
-        verified_bps:  core::bps(verified, total),
-        published_bps: core::bps(published, total),
+        verified_bps:  ecosystem_dashboard_core::bps(verified, total),
+        published_bps: ecosystem_dashboard_core::bps(published, total),
         remaining:     total - verified,
     };
 }
