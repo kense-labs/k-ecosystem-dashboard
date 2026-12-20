@@ -1,0 +1,8 @@
+{
+  "scope": "K 生态 2000 库全景进度看板汇总器，强制 published <= verified <= total 层次守恒不变量并计算万分比完成率。",
+  "domain": "总数、已验证数与已发布数层次守恒及违背不变量共 16 组进度看板验证。",
+  "mutant": [
+    "    if verified < 0 || published < 0 || verified > total || published > verified {",
+    "    if verified < 0 || published < 0 || verified > total {"
+  ]
+}
