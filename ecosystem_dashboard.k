@@ -11,13 +11,13 @@ struct ProgressBoard {
     remaining:     i64  = 0,
 }
 
-fn dashboard_diagnostic(rc: i64) -> const u8[:] {
+inline fn dashboard_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "non_positive_catalog_total"; }
     return "progress_hierarchy_invariant_violated";
 }
 
-fn render_progress(total: i64, verified: i64, published: i64) -> ProgressBoard {
+inline fn render_progress(total: i64, verified: i64, published: i64) -> ProgressBoard {
     if total <= 0 {
         return ProgressBoard { ok: false, rc: 1, .. };
     }
